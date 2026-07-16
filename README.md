@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+穏やかに元気に
 <!--
 **nsdhnt/nsdhnt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
