@@ -7,6 +7,9 @@
   alt="my skills" 
   src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,sass,js,ts,react,astro,figma,illustrator,photoshop" 
 />
+
+## 📖 Learning
+<img alt="my learning" src="https://skillicons.dev/icons?theme=dark&perline=7&i=next,php,python,mysql" />
 <!--
 **nsdhnt/nsdhnt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
