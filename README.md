@@ -1,6 +1,12 @@
 ## Hi there 👋
 
 穏やかに元気に
+
+## 🌱 Skills
+<img 
+  alt="my skills" 
+  src="https://skillicons.dev/icons?theme=dark&perline=7&i=html,css,js,ts,react,figma" 
+/>
 <!--
 **nsdhnt/nsdhnt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
